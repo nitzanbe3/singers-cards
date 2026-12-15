@@ -1,0 +1,91 @@
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  padding: 16px;
+  font-family: Arial, Helvetica, sans-serif;
+  background: #fafafa;
+  color: #222;
+}
+
+h1 {
+  text-align: center;
+  color: #d90000;
+  margin: 8px 0 16px;
+}
+
+.filters {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+}
+
+.filters button {
+  padding: 6px 14px;
+  border: 1px solid #d90000;
+  border-radius: 6px;
+  background: #fff;
+  color: #d90000;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.filters button:hover,
+.filters button.active {
+  background: #d90000;
+  color: #fff;
+}
+
+#count {
+  text-align: center;
+  color: #d90000;
+  font-weight: bold;
+  margin: 14px 0;
+}
+
+#cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+  gap: 14px;
+}
+
+article {
+  background: #fff;
+  border: 1px solid #d90000;
+  border-radius: 8px;
+  padding: 12px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+article h2 {
+  margin: 4px 0;
+  color: #1a3fd1;
+  font-size: 20px;
+}
+
+article .meta {
+  font-size: 12px;
+  font-weight: bold;
+  margin: 0 0 8px;
+}
+
+article p.bio {
+  font-size: 13px;
+  line-height: 1.5;
+  text-align: right;
+  white-space: pre-line;
+  max-height: 220px;
+  overflow-y: auto;
+}
+
+article img {
+  width: 200px;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 6px;
+  margin-top: auto;
+}
